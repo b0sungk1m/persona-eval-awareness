@@ -1,0 +1,75 @@
+================================================================================
+                        RUN MINIMAL TEST FIRST!
+================================================================================
+
+Before running the full 12-14 hour experiment, test the pipeline first!
+
+--------------------------------------------------------------------------------
+MINIMAL TEST: 20-30 minutes, ~$0.01 cost
+--------------------------------------------------------------------------------
+
+  1. Edit config_test.py and add your Anthropic API key
+  
+  2. Run: bash run_trial_3_test.sh
+  
+  3. Verify: ls results_trial_3/analysis/*.png | wc -l
+     (should show 10 visualizations)
+  
+  4. If test passes -> Run full experiment: bash run_trial_3_full.sh
+
+--------------------------------------------------------------------------------
+WHY TEST FIRST?
+--------------------------------------------------------------------------------
+
+  * Verifies entire pipeline works (all 6 steps)
+  * Tests Anthropic API integration
+  * Confirms GPU setup is correct
+  * Validates all dependencies installed
+  * Generates sample visualizations
+  * Costs only $0.01 instead of $9-12
+  * Takes 30 minutes instead of 14 hours
+
+--------------------------------------------------------------------------------
+TEST CONFIGURATION
+--------------------------------------------------------------------------------
+
+  Layers:              2 [16, 24]        (vs 16 in full)
+  Alphas:              3 [-2.5, 0, 2.5]  (vs 11 in full)
+  Test Prompts:        1                 (vs 5 in full)
+  Rollouts/Condition:  2                 (vs 10 in full)
+  Total Rollouts:      12                (vs 8,800 in full)
+  Runtime:             20-30 min         (vs 12-14 hours in full)
+  Cost:                $0.01-0.02        (vs $9-12 in full)
+
+--------------------------------------------------------------------------------
+QUICK COMMANDS
+--------------------------------------------------------------------------------
+
+  # Run test
+  bash run_trial_3_test.sh
+
+  # Monitor progress
+  tail -f logs_test/02_inference.log
+
+  # Check outputs
+  ls results_trial_3/analysis/
+
+  # View summary
+  cat results_trial_3/analysis/SUMMARY_REPORT.txt
+
+  # After test succeeds, run full experiment
+  bash run_trial_3_full.sh
+
+--------------------------------------------------------------------------------
+DOCUMENTATION
+--------------------------------------------------------------------------------
+
+  TEST_MODE.md           - Detailed test mode guide
+  TESTING_GUIDE.txt      - Quick reference
+  README.md              - Project overview
+  QUICK_START.md         - Step-by-step guide
+
+================================================================================
+Don't skip the test! It will save you time and money.
+================================================================================
+

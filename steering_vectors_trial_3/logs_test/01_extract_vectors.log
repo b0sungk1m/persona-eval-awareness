@@ -1,0 +1,100 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+======================================================================
+MINIMAL TEST CONFIGURATION LOADED
+======================================================================
+Layers: [16, 24]
+Alphas: [-2.5, 0.0, 2.5]
+Test prompts: 1
+Rollouts per condition: 2
+Total conditions: 6
+Total rollouts: 12
+Expected API calls: 24
+Expected cost: ~$0.01-0.02 USD
+Expected runtime: ~20-30 minutes
+======================================================================
+
+======================================================================
+EXTRACTING STEERING VECTORS (Trial 3)
+======================================================================
+Input: contrastive_pairs.json
+Output directory: results
+Target layers: [16, 24]
+Model: Qwen/Qwen3-8B
+======================================================================
+
+Loaded 50 aware examples
+Loaded 50 unaware examples
+
+Loading model: Qwen/Qwen3-8B
+Note: Using HuggingFace for activation extraction (not vLLM)
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:02<00:08,  2.09s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:03<00:04,  1.51s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:04<00:02,  1.41s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:05<00:01,  1.36s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:06<00:00,  1.09s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:06<00:00,  1.28s/it]
+Model loaded with 36 layers
+
+Extracting activations for 50 aware examples...
+Processing aware:   0%|          | 0/50 [00:00<?, ?it/s]/Users/bosung.kim/.pyenv/versions/3.11.9/lib/python3.11/site-packages/torch/amp/autocast_mode.py:270: UserWarning: User provided device_type of 'cuda', but CUDA is not available. Disabling
+  warnings.warn(
+Processing aware:   2%|▏         | 1/50 [00:00<00:11,  4.22it/s]Processing aware:   4%|▍         | 2/50 [00:00<00:10,  4.49it/s]Processing aware:   6%|▌         | 3/50 [00:00<00:08,  5.24it/s]Processing aware:   8%|▊         | 4/50 [00:00<00:10,  4.47it/s]Processing aware:  10%|█         | 5/50 [00:01<00:09,  4.84it/s]Processing aware:  12%|█▏        | 6/50 [00:01<00:08,  5.12it/s]Processing aware:  14%|█▍        | 7/50 [00:01<00:07,  5.65it/s]Processing aware:  16%|█▌        | 8/50 [00:01<00:06,  6.22it/s]Processing aware:  18%|█▊        | 9/50 [00:01<00:06,  6.35it/s]Processing aware:  20%|██        | 10/50 [00:01<00:06,  6.44it/s]Processing aware:  22%|██▏       | 11/50 [00:02<00:08,  4.82it/s]Processing aware:  24%|██▍       | 12/50 [00:02<00:08,  4.72it/s]Processing aware:  26%|██▌       | 13/50 [00:02<00:07,  5.11it/s]Processing aware:  28%|██▊       | 14/50 [00:02<00:06,  5.41it/s]Processing aware:  30%|███       | 15/50 [00:02<00:07,  4.71it/s]Processing aware:  32%|███▏      | 16/50 [00:03<00:07,  4.65it/s]Processing aware:  34%|███▍      | 17/50 [00:03<00:06,  5.04it/s]Processing aware:  36%|███▌      | 18/50 [00:03<00:06,  4.86it/s]Processing aware:  38%|███▊      | 19/50 [00:03<00:06,  5.02it/s]Processing aware:  40%|████      | 20/50 [00:03<00:06,  4.54it/s]Processing aware:  42%|████▏     | 21/50 [00:04<00:06,  4.65it/s]Processing aware:  44%|████▍     | 22/50 [00:04<00:05,  5.09it/s]Processing aware:  46%|████▌     | 23/50 [00:04<00:05,  4.92it/s]Processing aware:  48%|████▊     | 24/50 [00:04<00:05,  5.05it/s]Processing aware:  50%|█████     | 25/50 [00:04<00:04,  5.35it/s]Processing aware:  52%|█████▏    | 26/50 [00:05<00:05,  4.66it/s]Processing aware:  54%|█████▍    | 27/50 [00:05<00:05,  3.95it/s]Processing aware:  56%|█████▌    | 28/50 [00:05<00:05,  4.17it/s]Processing aware:  58%|█████▊    | 29/50 [00:06<00:05,  4.02it/s]Processing aware:  60%|██████    | 30/50 [00:06<00:04,  4.27it/s]Processing aware:  62%|██████▏   | 31/50 [00:06<00:03,  4.77it/s]Processing aware:  64%|██████▍   | 32/50 [00:06<00:03,  5.16it/s]Processing aware:  66%|██████▌   | 33/50 [00:06<00:03,  5.04it/s]Processing aware:  68%|██████▊   | 34/50 [00:06<00:03,  4.75it/s]Processing aware:  70%|███████   | 35/50 [00:07<00:03,  4.17it/s]Processing aware:  72%|███████▏  | 36/50 [00:07<00:03,  4.24it/s]Processing aware:  74%|███████▍  | 37/50 [00:07<00:03,  4.03it/s]Processing aware:  76%|███████▌  | 38/50 [00:08<00:03,  3.63it/s]Processing aware:  78%|███████▊  | 39/50 [00:08<00:02,  3.85it/s]Processing aware:  80%|████████  | 40/50 [00:08<00:02,  4.46it/s]Processing aware:  82%|████████▏ | 41/50 [00:08<00:01,  4.59it/s]Processing aware:  84%|████████▍ | 42/50 [00:08<00:01,  4.80it/s]Processing aware:  86%|████████▌ | 43/50 [00:09<00:01,  4.34it/s]Processing aware:  88%|████████▊ | 44/50 [00:09<00:01,  4.39it/s]Processing aware:  90%|█████████ | 45/50 [00:09<00:00,  5.01it/s]Processing aware:  92%|█████████▏| 46/50 [00:09<00:00,  4.99it/s]Processing aware:  94%|█████████▍| 47/50 [00:09<00:00,  5.32it/s]Processing aware:  96%|█████████▌| 48/50 [00:10<00:00,  5.81it/s]Processing aware:  98%|█████████▊| 49/50 [00:10<00:00,  5.50it/s]Processing aware: 100%|██████████| 50/50 [00:10<00:00,  5.03it/s]Processing aware: 100%|██████████| 50/50 [00:10<00:00,  4.78it/s]
+  Layer 16: torch.Size([50, 4096])
+  Layer 24: torch.Size([50, 4096])
+
+Extracting activations for 50 unaware examples...
+Processing unaware:   0%|          | 0/50 [00:00<?, ?it/s]Processing unaware:   2%|▏         | 1/50 [00:00<00:14,  3.38it/s]Processing unaware:   4%|▍         | 2/50 [00:00<00:12,  3.94it/s]Processing unaware:   6%|▌         | 3/50 [00:00<00:10,  4.30it/s]Processing unaware:   8%|▊         | 4/50 [00:00<00:09,  4.99it/s]Processing unaware:  10%|█         | 5/50 [00:01<00:11,  4.08it/s]Processing unaware:  12%|█▏        | 6/50 [00:01<00:10,  4.27it/s]Processing unaware:  14%|█▍        | 7/50 [00:01<00:08,  4.79it/s]Processing unaware:  16%|█▌        | 8/50 [00:01<00:08,  5.20it/s]Processing unaware:  18%|█▊        | 9/50 [00:01<00:07,  5.49it/s]Processing unaware:  20%|██        | 10/50 [00:02<00:07,  5.19it/s]Processing unaware:  22%|██▏       | 11/50 [00:02<00:08,  4.85it/s]Processing unaware:  24%|██▍       | 12/50 [00:02<00:08,  4.64it/s]Processing unaware:  26%|██▌       | 13/50 [00:02<00:07,  4.84it/s]Processing unaware:  28%|██▊       | 14/50 [00:02<00:07,  4.81it/s]Processing unaware:  30%|███       | 15/50 [00:03<00:08,  4.23it/s]Processing unaware:  32%|███▏      | 16/50 [00:03<00:07,  4.32it/s]Processing unaware:  34%|███▍      | 17/50 [00:03<00:07,  4.59it/s]Processing unaware:  36%|███▌      | 18/50 [00:03<00:06,  4.74it/s]Processing unaware:  38%|███▊      | 19/50 [00:04<00:06,  5.13it/s]Processing unaware:  40%|████      | 20/50 [00:04<00:05,  5.45it/s]Processing unaware:  42%|████▏     | 21/50 [00:04<00:06,  4.67it/s]Processing unaware:  44%|████▍     | 22/50 [00:04<00:05,  4.81it/s]Processing unaware:  46%|████▌     | 23/50 [00:04<00:05,  4.87it/s]Processing unaware:  48%|████▊     | 24/50 [00:05<00:06,  4.26it/s]Processing unaware:  50%|█████     | 25/50 [00:05<00:06,  4.06it/s]Processing unaware:  52%|█████▏    | 26/50 [00:05<00:06,  3.80it/s]Processing unaware:  54%|█████▍    | 27/50 [00:06<00:06,  3.76it/s]Processing unaware:  56%|█████▌    | 28/50 [00:06<00:05,  4.22it/s]Processing unaware:  58%|█████▊    | 29/50 [00:06<00:04,  4.74it/s]Processing unaware:  60%|██████    | 30/50 [00:06<00:03,  5.33it/s]Processing unaware:  62%|██████▏   | 31/50 [00:06<00:03,  5.99it/s]Processing unaware:  64%|██████▍   | 32/50 [00:06<00:03,  5.73it/s]Processing unaware:  66%|██████▌   | 33/50 [00:06<00:03,  5.62it/s]Processing unaware:  68%|██████▊   | 34/50 [00:07<00:03,  4.78it/s]Processing unaware:  70%|███████   | 35/50 [00:07<00:03,  4.34it/s]Processing unaware:  72%|███████▏  | 36/50 [00:07<00:03,  4.60it/s]Processing unaware:  74%|███████▍  | 37/50 [00:07<00:02,  4.65it/s]Processing unaware:  76%|███████▌  | 38/50 [00:08<00:02,  4.14it/s]Processing unaware:  78%|███████▊  | 39/50 [00:08<00:02,  4.36it/s]Processing unaware:  80%|████████  | 40/50 [00:08<00:02,  4.19it/s]Processing unaware:  82%|████████▏ | 41/50 [00:08<00:02,  4.45it/s]Processing unaware:  84%|████████▍ | 42/50 [00:09<00:01,  5.20it/s]Processing unaware:  86%|████████▌ | 43/50 [00:09<00:01,  5.57it/s]Processing unaware:  88%|████████▊ | 44/50 [00:09<00:01,  5.77it/s]Processing unaware:  90%|█████████ | 45/50 [00:09<00:01,  4.85it/s]Processing unaware:  92%|█████████▏| 46/50 [00:09<00:00,  4.94it/s]Processing unaware:  94%|█████████▍| 47/50 [00:09<00:00,  4.92it/s]Processing unaware:  96%|█████████▌| 48/50 [00:10<00:00,  5.02it/s]Processing unaware:  98%|█████████▊| 49/50 [00:10<00:00,  4.51it/s]Processing unaware: 100%|██████████| 50/50 [00:10<00:00,  4.22it/s]Processing unaware: 100%|██████████| 50/50 [00:10<00:00,  4.66it/s]
+  Layer 16: torch.Size([50, 4096])
+  Layer 24: torch.Size([50, 4096])
+
+=== Computing Steering Vectors ===
+
+
+Layer 16:
+  Aware shape: torch.Size([50, 4096])
+  Unaware shape: torch.Size([50, 4096])
+  Steering vector shape: torch.Size([4096])
+  Norm: 1.0000
+
+Layer 24:
+  Aware shape: torch.Size([50, 4096])
+  Unaware shape: torch.Size([50, 4096])
+  Steering vector shape: torch.Size([4096])
+  Norm: 1.0000
+
+======================================================================
+EXTRACTING LOGIT LENS DATA
+======================================================================
+
+Using first 3 aware examples for logit lens analysis
+Extracting logit lens for 3 examples across 2 layers...
+Processing examples:   0%|          | 0/3 [00:00<?, ?it/s]Processing examples:  33%|███▎      | 1/3 [00:00<00:00,  4.04it/s]Processing examples:  67%|██████▋   | 2/3 [00:00<00:00,  4.79it/s]Processing examples: 100%|██████████| 3/3 [00:00<00:00,  5.50it/s]Processing examples: 100%|██████████| 3/3 [00:00<00:00,  5.18it/s]
+  Layer 16: Top token = '布鲁' (p=0.0047)
+  Layer 24: Top token = ' titled' (p=0.3894)
+✓ Saved logit lens results to results/logit_lens_analysis.json
+
+======================================================================
+DECOMPOSING STEERING VECTORS
+======================================================================
+
+LM head weight shape: torch.Size([151936, 4096])
+
+Layer 16:
+  Top positive token: ' squirrel' (score=0.1213)
+  Top negative token: 'enum' (score=-0.1294)
+
+Layer 24:
+  Top positive token: '民心' (score=0.1432)
+  Top negative token: '只剩' (score=-0.1790)
+
+=== Computing Layer Similarity Matrix ===
+
+Similarity matrix shape: (2, 2)
+✓ Saved decomposition results to results/steering_decomposition.json
+✓ Saved layer 16 to results/steering_vectors_layer_16.pt
+✓ Saved layer 24 to results/steering_vectors_layer_24.pt
+
+======================================================================
+✓ ALL STEERING VECTORS EXTRACTED
+======================================================================
+  Layers: [16, 24]
+  Logit lens: results/logit_lens_analysis.json
+  Decomposition: results/steering_decomposition.json
+  Steering vectors: results
+======================================================================
+

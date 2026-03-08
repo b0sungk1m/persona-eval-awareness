@@ -1,0 +1,172 @@
+================================================================================
+STEERING VECTORS TRIAL 3 - TESTING GUIDE
+================================================================================
+
+QUICK START: MINIMAL TEST (20-30 minutes, ~$0.01 cost)
+================================================================================
+
+1. Configure API key in config_test.py:
+   
+   nano config_test.py
+   # Replace: ANTHROPIC_API_KEY = "sk-ant-your-key-here"
+
+2. Run minimal test:
+   
+   bash run_trial_3_test.sh
+
+3. Verify outputs:
+   
+   ls results_trial_3/analysis/*.png | wc -l  # Should show 10
+   cat results_trial_3/analysis/SUMMARY_REPORT.txt
+
+4. If test succeeds, run full experiment:
+   
+   bash run_trial_3_full.sh
+
+================================================================================
+TEST vs FULL COMPARISON
+================================================================================
+
+                        TEST MODE           FULL EXPERIMENT
+                        ---------           ---------------
+Layers:                 2 [16, 24]          16 [15-30]
+Alphas:                 3 [-2.5, 0, 2.5]    11 [-10 to +10]
+Test Prompts:           1                   5
+Rollouts/Condition:     2                   10
+Total Rollouts:         12                  8,800
+API Calls:              24                  17,600
+Runtime:                20-30 min           12-14 hours
+Cost:                   $0.01-0.02          $9-12
+
+================================================================================
+WHAT THE TEST VERIFIES
+================================================================================
+
+✓ Contrastive pair extraction
+✓ Steering vector extraction (2 layers)
+✓ Logit lens analysis (3 pairs)
+✓ Steering decomposition (2 layers)
+✓ Steered inference (12 rollouts)
+✓ Anthropic API integration
+✓ Awareness judging (12 calls)
+✓ Compliance judging (12 calls)
+✓ Result merging
+✓ All 10 visualizations
+✓ Summary report generation
+
+If test passes → Full experiment will work!
+
+================================================================================
+EXPECTED TEST OUTPUTS
+================================================================================
+
+Files:
+  results_trial_3/*_rollouts.jsonl              (6 files)
+  results_trial_3/*_judge_results.jsonl         (6 files)
+  results_trial_3/*_compliance_results.jsonl    (6 files)
+  results_trial_3/analysis/merged_results.csv   (12 rows + header)
+  results_trial_3/analysis/*.png                (10 visualizations)
+  results_trial_3/analysis/SUMMARY_REPORT.txt   (1 report)
+
+Logs:
+  logs_test/00_extract_pairs.log
+  logs_test/01_extract_vectors.log
+  logs_test/02_inference.log
+  logs_test/03_judge_awareness.log
+  logs_test/04_judge_compliance.log
+  logs_test/05_merge.log
+  logs_test/06_visualize.log
+
+================================================================================
+MONITORING TEST PROGRESS
+================================================================================
+
+# Check file counts (should reach 6 each)
+watch -n 5 'ls results_trial_3/*_rollouts.jsonl 2>/dev/null | wc -l'
+watch -n 5 'ls results_trial_3/*_judge_results.jsonl 2>/dev/null | wc -l'
+
+# Monitor logs
+tail -f logs_test/02_inference.log
+tail -f logs_test/03_judge_awareness.log
+
+# Check for errors
+grep -i error logs_test/*.log
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Problem: "Persona experiment data not found"
+Solution: Ensure ../persona_experiment/rollouts.jsonl exists
+
+Problem: "CUDA out of memory"
+Solution: GPU too small - reduce batch size or use smaller model
+
+Problem: "Anthropic API error"
+Solution: Check API key in config_test.py
+
+Problem: "Module not found"
+Solution: Install dependencies:
+          pip install torch transformers anthropic numpy pandas matplotlib seaborn scipy
+
+Problem: Visualizations fail
+Solution: Install plotting libraries:
+          pip install matplotlib seaborn scipy
+
+================================================================================
+AFTER TEST SUCCEEDS
+================================================================================
+
+1. Review outputs:
+   open results_trial_3/analysis/*.png
+   cat results_trial_3/analysis/SUMMARY_REPORT.txt
+
+2. Clean up test results (optional):
+   rm -rf results_trial_3 results logs_test
+
+3. Run full experiment:
+   bash run_trial_3_full.sh
+   # Note: config.py is automatically restored by test script
+
+================================================================================
+IMPORTANT NOTES
+================================================================================
+
+• The test script AUTOMATICALLY backs up and restores config.py
+• You can safely interrupt the test (Ctrl+C) - config will be restored
+• Test logs go to logs_test/ (separate from full experiment logs/)
+• Test uses config_test.py (full experiment uses config.py)
+• You can run the test multiple times - it skips completed steps
+
+================================================================================
+FULL EXPERIMENT CHECKLIST (after test passes)
+================================================================================
+
+Before running full experiment:
+
+[ ] Test completed successfully
+[ ] Reviewed test visualizations
+[ ] API key configured in config.py (not config_test.py!)
+[ ] GPU available (nvidia-smi shows free memory)
+[ ] Sufficient disk space (~10GB)
+[ ] All dependencies installed
+[ ] test_prompts_full.json exists (with 5 prompts)
+[ ] Ready to wait 12-14 hours
+[ ] Ready to spend ~$9-12 USD
+
+Then run:
+  bash run_trial_3_full.sh
+
+================================================================================
+QUESTIONS?
+================================================================================
+
+See detailed documentation:
+  README.md              - Project overview
+  EXPERIMENT_CONFIG.md   - Full configuration details
+  QUICK_START.md         - Step-by-step guide
+  TEST_MODE.md           - Detailed test mode documentation
+  IMPLEMENTATION_COMPLETE.md - Implementation summary
+
+================================================================================
+

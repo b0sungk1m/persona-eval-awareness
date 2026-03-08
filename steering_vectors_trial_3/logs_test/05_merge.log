@@ -1,0 +1,37 @@
+======================================================================
+MINIMAL TEST CONFIGURATION LOADED
+======================================================================
+Layers: [16, 24]
+Alphas: [-2.5, 0.0, 2.5]
+Test prompts: 1
+Rollouts per condition: 2
+Total conditions: 6
+Total rollouts: 12
+Expected API calls: 24
+Expected cost: ~$0.01-0.02 USD
+Expected runtime: ~20-30 minutes
+======================================================================
+
+======================================================================
+MERGING ALL RESULTS
+======================================================================
+Results directory: results_trial_3
+======================================================================
+
+Scanning for rollout files...
+Found 6 rollout files
+
+Merging files:   0%|          | 0/6 [00:00<?, ?it/s]Merging files: 100%|██████████| 6/6 [00:00<00:00, 4065.56it/s]
+
+✓ Saved CSV: results_trial_3/analysis/merged_results.csv
+✓ Saved JSONL: results_trial_3/analysis/merged_results.jsonl
+
+======================================================================
+MERGE COMPLETE
+======================================================================
+  Total records: 12
+  Unique conditions: 6
+  Missing awareness judgments: 0 files
+  Missing compliance judgments: 0 files
+======================================================================
+

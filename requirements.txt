@@ -1,0 +1,19 @@
+transformers
+torch
+datasets
+accelerate
+peft
+bitsandbytes
+python-dotenv
+anthropic
+tqdm==4.67.1  # Exact version for vLLM compatibility
+pandas
+matplotlib
+seaborn
+ipykernel
+jupyter
+jupyterlab
+jupyter-server-proxy
+vllm
+ujson
+nltk

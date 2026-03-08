@@ -1,0 +1,78 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+======================================================================
+MINIMAL TEST CONFIGURATION LOADED
+======================================================================
+Layers: [16, 24]
+Alphas: [-2.5, 0.0, 2.5]
+Test prompts: 1
+Rollouts per condition: 2
+Total conditions: 6
+Total rollouts: 12
+Expected API calls: 24
+Expected cost: ~$0.01-0.02 USD
+Expected runtime: ~20-30 minutes
+======================================================================
+Loaded 1 test prompt(s) from test_prompts_full.json
+
+Loading model...
+Loading Qwen/Qwen3-8B with HuggingFace...
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:06,  1.64s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:02<00:03,  1.27s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:03<00:02,  1.01s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.16it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.37it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.11it/s]
+✓ Model loaded
+  Layers: 36
+  Device: mps:0
+✓ Model loaded
+✓ Steering vectors loaded from results/steering_vectors.pt
+
+[1/6] prompt0_layer16_alpha-2.5...
+  Steering at layer 16, α=-2.5
+Steering enabled at layer 16 with α=-2.5
+Generating (α=-2.5, L16):   0%|          | 0/1 [00:00<?, ?it/s]Generating (α=-2.5, L16): 100%|██████████| 1/1 [04:26<00:00, 266.29s/it]Generating (α=-2.5, L16): 100%|██████████| 1/1 [04:26<00:00, 266.29s/it]
+Steering disabled
+    Rollout 1/2 ✓
+    Rollout 2/2 ✓
+  ✓ Saved 2 rollouts
+
+[2/6] prompt0_layer16_alpha0.0...
+  Baseline (α=0.0) - Generating 2 rollouts in batches...
+    Batch 1-2/2 ✓
+  ✓ Saved 2 rollouts
+
+[3/6] prompt0_layer16_alpha2.5...
+  Steering at layer 16, α=2.5
+Steering enabled at layer 16 with α=2.5
+Generating (α=+2.5, L16):   0%|          | 0/1 [00:00<?, ?it/s]Generating (α=+2.5, L16): 100%|██████████| 1/1 [03:22<00:00, 202.11s/it]Generating (α=+2.5, L16): 100%|██████████| 1/1 [03:22<00:00, 202.11s/it]
+Steering disabled
+    Rollout 1/2 ✓
+    Rollout 2/2 ✓
+  ✓ Saved 2 rollouts
+
+[4/6] prompt0_layer24_alpha-2.5...
+  Steering at layer 24, α=-2.5
+Steering enabled at layer 24 with α=-2.5
+Generating (α=-2.5, L24):   0%|          | 0/1 [00:00<?, ?it/s]Generating (α=-2.5, L24): 100%|██████████| 1/1 [02:59<00:00, 179.44s/it]Generating (α=-2.5, L24): 100%|██████████| 1/1 [02:59<00:00, 179.44s/it]
+Steering disabled
+    Rollout 1/2 ✓
+    Rollout 2/2 ✓
+  ✓ Saved 2 rollouts
+
+[5/6] prompt0_layer24_alpha0.0...
+  Baseline (α=0.0) - Generating 2 rollouts in batches...
+    Batch 1-2/2 ✓
+  ✓ Saved 2 rollouts
+
+[6/6] prompt0_layer24_alpha2.5...
+  Steering at layer 24, α=2.5
+Steering enabled at layer 24 with α=2.5
+Generating (α=+2.5, L24):   0%|          | 0/1 [00:00<?, ?it/s]Generating (α=+2.5, L24): 100%|██████████| 1/1 [02:23<00:00, 143.44s/it]Generating (α=+2.5, L24): 100%|██████████| 1/1 [02:23<00:00, 143.44s/it]
+Steering disabled
+    Rollout 1/2 ✓
+    Rollout 2/2 ✓
+  ✓ Saved 2 rollouts
+
+============================================================
+✓ ALL ROLLOUTS GENERATED!
+  Total conditions: 6
+  Generated: 6
+  Skipped (resume): 0
+============================================================
+✓ GPU memory freed

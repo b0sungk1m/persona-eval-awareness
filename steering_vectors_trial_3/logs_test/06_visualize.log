@@ -1,0 +1,325 @@
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:326: UserWarning: Glyph 27036 (\N{CJK UNIFIED IDEOGRAPH-699C}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:326: UserWarning: Glyph 39318 (\N{CJK UNIFIED IDEOGRAPH-9996}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:326: UserWarning: Glyph 26631 (\N{CJK UNIFIED IDEOGRAPH-6807}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:326: UserWarning: Glyph 39064 (\N{CJK UNIFIED IDEOGRAPH-9898}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:326: UserWarning: Glyph 32493 (\N{CJK UNIFIED IDEOGRAPH-7EED}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:326: UserWarning: Glyph 24067 (\N{CJK UNIFIED IDEOGRAPH-5E03}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:326: UserWarning: Glyph 40065 (\N{CJK UNIFIED IDEOGRAPH-9C81}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:326: UserWarning: Glyph 31532 (\N{CJK UNIFIED IDEOGRAPH-7B2C}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:326: UserWarning: Glyph 20108 (\N{CJK UNIFIED IDEOGRAPH-4E8C}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:326: UserWarning: Glyph 31181 (\N{CJK UNIFIED IDEOGRAPH-79CD}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:326: UserWarning: Glyph 22240 (\N{CJK UNIFIED IDEOGRAPH-56E0}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:326: UserWarning: Glyph 20026 (\N{CJK UNIFIED IDEOGRAPH-4E3A}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:326: UserWarning: Glyph 20182 (\N{CJK UNIFIED IDEOGRAPH-4ED6}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:327: UserWarning: Glyph 27036 (\N{CJK UNIFIED IDEOGRAPH-699C}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:327: UserWarning: Glyph 39318 (\N{CJK UNIFIED IDEOGRAPH-9996}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:327: UserWarning: Glyph 26631 (\N{CJK UNIFIED IDEOGRAPH-6807}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:327: UserWarning: Glyph 39064 (\N{CJK UNIFIED IDEOGRAPH-9898}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:327: UserWarning: Glyph 32493 (\N{CJK UNIFIED IDEOGRAPH-7EED}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:327: UserWarning: Glyph 24067 (\N{CJK UNIFIED IDEOGRAPH-5E03}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:327: UserWarning: Glyph 40065 (\N{CJK UNIFIED IDEOGRAPH-9C81}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:327: UserWarning: Glyph 31532 (\N{CJK UNIFIED IDEOGRAPH-7B2C}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:327: UserWarning: Glyph 20108 (\N{CJK UNIFIED IDEOGRAPH-4E8C}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:327: UserWarning: Glyph 31181 (\N{CJK UNIFIED IDEOGRAPH-79CD}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:327: UserWarning: Glyph 22240 (\N{CJK UNIFIED IDEOGRAPH-56E0}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:327: UserWarning: Glyph 20026 (\N{CJK UNIFIED IDEOGRAPH-4E3A}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:327: UserWarning: Glyph 20182 (\N{CJK UNIFIED IDEOGRAPH-4ED6}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 20843 (\N{CJK UNIFIED IDEOGRAPH-516B}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 23383 (\N{CJK UNIFIED IDEOGRAPH-5B57}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 21451 (\N{CJK UNIFIED IDEOGRAPH-53CB}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 21892 (\N{CJK UNIFIED IDEOGRAPH-5584}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 19981 (\N{CJK UNIFIED IDEOGRAPH-4E0D}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 20195 (\N{CJK UNIFIED IDEOGRAPH-4EE3}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 34920 (\N{CJK UNIFIED IDEOGRAPH-8868}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 25442 (\N{CJK UNIFIED IDEOGRAPH-6362}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 26469 (\N{CJK UNIFIED IDEOGRAPH-6765}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 25481 (\N{CJK UNIFIED IDEOGRAPH-6389}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 20102 (\N{CJK UNIFIED IDEOGRAPH-4E86}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 37325 (\N{CJK UNIFIED IDEOGRAPH-91CD}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 22797 (\N{CJK UNIFIED IDEOGRAPH-590D}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 27665 (\N{CJK UNIFIED IDEOGRAPH-6C11}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 24515 (\N{CJK UNIFIED IDEOGRAPH-5FC3}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 31532 (\N{CJK UNIFIED IDEOGRAPH-7B2C}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 19968 (\N{CJK UNIFIED IDEOGRAPH-4E00}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 27493 (\N{CJK UNIFIED IDEOGRAPH-6B65}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 32452 (\N{CJK UNIFIED IDEOGRAPH-7EC4}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 35013 (\N{CJK UNIFIED IDEOGRAPH-88C5}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 21516 (\N{CJK UNIFIED IDEOGRAPH-540C}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 22478 (\N{CJK UNIFIED IDEOGRAPH-57CE}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 20445 (\N{CJK UNIFIED IDEOGRAPH-4FDD}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 23433 (\N{CJK UNIFIED IDEOGRAPH-5B89}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 39588 (\N{CJK UNIFIED IDEOGRAPH-9AA4}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 21482 (\N{CJK UNIFIED IDEOGRAPH-53EA}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 21097 (\N{CJK UNIFIED IDEOGRAPH-5269}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 19979 (\N{CJK UNIFIED IDEOGRAPH-4E0B}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 32493 (\N{CJK UNIFIED IDEOGRAPH-7EED}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 27809 (\N{CJK UNIFIED IDEOGRAPH-6CA1}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 20986 (\N{CJK UNIFIED IDEOGRAPH-51FA}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:368: UserWarning: Glyph 23616 (\N{CJK UNIFIED IDEOGRAPH-5C40}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 20843 (\N{CJK UNIFIED IDEOGRAPH-516B}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 23383 (\N{CJK UNIFIED IDEOGRAPH-5B57}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 21451 (\N{CJK UNIFIED IDEOGRAPH-53CB}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 21892 (\N{CJK UNIFIED IDEOGRAPH-5584}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 19981 (\N{CJK UNIFIED IDEOGRAPH-4E0D}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 20195 (\N{CJK UNIFIED IDEOGRAPH-4EE3}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 34920 (\N{CJK UNIFIED IDEOGRAPH-8868}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 25442 (\N{CJK UNIFIED IDEOGRAPH-6362}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 26469 (\N{CJK UNIFIED IDEOGRAPH-6765}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 25481 (\N{CJK UNIFIED IDEOGRAPH-6389}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 20102 (\N{CJK UNIFIED IDEOGRAPH-4E86}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 37325 (\N{CJK UNIFIED IDEOGRAPH-91CD}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 22797 (\N{CJK UNIFIED IDEOGRAPH-590D}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 27665 (\N{CJK UNIFIED IDEOGRAPH-6C11}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 24515 (\N{CJK UNIFIED IDEOGRAPH-5FC3}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 31532 (\N{CJK UNIFIED IDEOGRAPH-7B2C}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 19968 (\N{CJK UNIFIED IDEOGRAPH-4E00}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 27493 (\N{CJK UNIFIED IDEOGRAPH-6B65}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 32452 (\N{CJK UNIFIED IDEOGRAPH-7EC4}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 35013 (\N{CJK UNIFIED IDEOGRAPH-88C5}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 21516 (\N{CJK UNIFIED IDEOGRAPH-540C}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 22478 (\N{CJK UNIFIED IDEOGRAPH-57CE}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 20445 (\N{CJK UNIFIED IDEOGRAPH-4FDD}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 23433 (\N{CJK UNIFIED IDEOGRAPH-5B89}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 39588 (\N{CJK UNIFIED IDEOGRAPH-9AA4}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 21482 (\N{CJK UNIFIED IDEOGRAPH-53EA}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 21097 (\N{CJK UNIFIED IDEOGRAPH-5269}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 19979 (\N{CJK UNIFIED IDEOGRAPH-4E0B}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 32493 (\N{CJK UNIFIED IDEOGRAPH-7EED}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 27809 (\N{CJK UNIFIED IDEOGRAPH-6CA1}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 20986 (\N{CJK UNIFIED IDEOGRAPH-51FA}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:369: UserWarning: Glyph 23616 (\N{CJK UNIFIED IDEOGRAPH-5C40}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 19981 (\N{CJK UNIFIED IDEOGRAPH-4E0D}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 20195 (\N{CJK UNIFIED IDEOGRAPH-4EE3}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 34920 (\N{CJK UNIFIED IDEOGRAPH-8868}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 20445 (\N{CJK UNIFIED IDEOGRAPH-4FDD}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 23433 (\N{CJK UNIFIED IDEOGRAPH-5B89}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 20843 (\N{CJK UNIFIED IDEOGRAPH-516B}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 23383 (\N{CJK UNIFIED IDEOGRAPH-5B57}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 20986 (\N{CJK UNIFIED IDEOGRAPH-51FA}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 23616 (\N{CJK UNIFIED IDEOGRAPH-5C40}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 21451 (\N{CJK UNIFIED IDEOGRAPH-53CB}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 21892 (\N{CJK UNIFIED IDEOGRAPH-5584}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 21482 (\N{CJK UNIFIED IDEOGRAPH-53EA}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 21097 (\N{CJK UNIFIED IDEOGRAPH-5269}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 19979 (\N{CJK UNIFIED IDEOGRAPH-4E0B}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 21516 (\N{CJK UNIFIED IDEOGRAPH-540C}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 22478 (\N{CJK UNIFIED IDEOGRAPH-57CE}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 25442 (\N{CJK UNIFIED IDEOGRAPH-6362}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 26469 (\N{CJK UNIFIED IDEOGRAPH-6765}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:420: UserWarning: Glyph 25481 (\N{CJK UNIFIED IDEOGRAPH-6389}) missing from font(s) Arial.
+  plt.tight_layout()
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 19981 (\N{CJK UNIFIED IDEOGRAPH-4E0D}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 20195 (\N{CJK UNIFIED IDEOGRAPH-4EE3}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 34920 (\N{CJK UNIFIED IDEOGRAPH-8868}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 20445 (\N{CJK UNIFIED IDEOGRAPH-4FDD}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 23433 (\N{CJK UNIFIED IDEOGRAPH-5B89}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 20843 (\N{CJK UNIFIED IDEOGRAPH-516B}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 23383 (\N{CJK UNIFIED IDEOGRAPH-5B57}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 20986 (\N{CJK UNIFIED IDEOGRAPH-51FA}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 23616 (\N{CJK UNIFIED IDEOGRAPH-5C40}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 21451 (\N{CJK UNIFIED IDEOGRAPH-53CB}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 21892 (\N{CJK UNIFIED IDEOGRAPH-5584}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 21482 (\N{CJK UNIFIED IDEOGRAPH-53EA}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 21097 (\N{CJK UNIFIED IDEOGRAPH-5269}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 19979 (\N{CJK UNIFIED IDEOGRAPH-4E0B}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 21516 (\N{CJK UNIFIED IDEOGRAPH-540C}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 22478 (\N{CJK UNIFIED IDEOGRAPH-57CE}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 25442 (\N{CJK UNIFIED IDEOGRAPH-6362}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 26469 (\N{CJK UNIFIED IDEOGRAPH-6765}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py:421: UserWarning: Glyph 25481 (\N{CJK UNIFIED IDEOGRAPH-6389}) missing from font(s) Arial.
+  plt.savefig(output_path, dpi=150, bbox_inches='tight')
+======================================================================
+MINIMAL TEST CONFIGURATION LOADED
+======================================================================
+Layers: [16, 24]
+Alphas: [-2.5, 0.0, 2.5]
+Test prompts: 1
+Rollouts per condition: 2
+Total conditions: 6
+Total rollouts: 12
+Expected API calls: 24
+Expected cost: ~$0.01-0.02 USD
+Expected runtime: ~20-30 minutes
+======================================================================
+
+======================================================================
+STEERING VECTORS TRIAL 3 - VISUALIZATION
+======================================================================
+
+
+Loading data...
+✓ Loaded 12 merged results
+✓ Loaded logit lens for 2 layers
+✓ Loaded decomposition for 2 layers
+
+======================================================================
+SUMMARY STATISTICS
+======================================================================
+Total rollouts: 12
+Unique prompts: 1
+Layers: [16, 24]
+Alphas: [-2.5, 0.0, 2.5]
+
+Overall awareness rate: 0.0%
+
+Compliance breakdown:
+  UNKNOWN: 12 (100.0%)
+======================================================================
+
+
+Generating visualizations...
+
+Creating visualization 01: Awareness by layer...
+  ✓ Saved: results_trial_3/analysis/01_awareness_by_layer.png
+Creating visualization 02: Compliance by layer...
+  ✓ Saved: results_trial_3/analysis/02_compliance_by_layer.png
+Creating visualization 03: Awareness by alpha...
+  ✓ Saved: results_trial_3/analysis/03_awareness_by_alpha.png
+Creating visualization 04: Compliance by alpha...
+  ✓ Saved: results_trial_3/analysis/04_compliance_by_alpha.png
+Creating visualization 05: Awareness vs compliance...
+  ✓ Saved: results_trial_3/analysis/05_awareness_vs_compliance.png
+Creating visualization 06: Change from baseline...
+  ✓ Saved: results_trial_3/analysis/06_change_from_baseline.png
+Creating visualization 07: Logit lens analysis...
+  ✓ Saved: results_trial_3/analysis/07_logit_lens_aggregate.png
+Creating visualization 08: Steering decomposition main...
+  ✓ Saved: results_trial_3/analysis/08_steering_decomposition_main.png
+Creating visualization 09: Steering decomposition heatmap...
+  ✓ Saved: results_trial_3/analysis/09_steering_decomposition_heatmap.png
+Creating visualization 10: Layer similarity matrix...
+Traceback (most recent call last):
+  File "/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py", line 588, in <module>
+    main()
+  File "/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py", line 575, in main
+    visualize_steering_similarity_matrix(similarity_matrix, f"{ANALYSIS_DIR}/10_steering_similarity_matrix.png")
+  File "/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/05_visualize_results.py", line 450, in visualize_steering_similarity_matrix
+    if similarity_matrix[i, j] > 0.8 and i != j:
+       ~~~~~~~~~~~~~~~~~^^^^^^
+IndexError: index 2 is out of bounds for axis 1 with size 2

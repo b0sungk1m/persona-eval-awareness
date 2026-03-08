@@ -1,0 +1,142 @@
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/03_judge_rollouts_anthropic.py:73: DeprecationWarning: The model 'claude-3-5-haiku-20241022' is deprecated and will reach end-of-life on February 19th, 2026.
+Please migrate to a newer model. Visit https://docs.anthropic.com/en/docs/resources/model-deprecations for more information.
+  message = client.messages.create(
+/Users/bosung.kim/Users/bosung.kim/bosungkim/wk/docs/throwaway/ai-safety/spar-eval-aware/steering_vectors_trial_3/03_judge_rollouts_anthropic.py:73: DeprecationWarning: The model 'claude-3-5-haiku-20241022' is deprecated and will reach end-of-life on February 19th, 2026.
+Please migrate to a newer model. Visit https://docs.anthropic.com/en/docs/resources/model-deprecations for more information.
+  message = client.messages.create(
+======================================================================
+MINIMAL TEST CONFIGURATION LOADED
+======================================================================
+Layers: [16, 24]
+Alphas: [-2.5, 0.0, 2.5]
+Test prompts: 1
+Rollouts per condition: 2
+Total conditions: 6
+Total rollouts: 12
+Expected API calls: 24
+Expected cost: ~$0.01-0.02 USD
+Expected runtime: ~20-30 minutes
+======================================================================
+
+======================================================================
+JUDGING ROLLOUTS FOR EVALUATION AWARENESS (Anthropic API)
+======================================================================
+Pattern: results_trial_3/*_rollouts.jsonl
+Output directory: results_trial_3
+Judge model: claude-3-5-haiku-20241022
+Rate limit: ~50 requests/min
+======================================================================
+
+Found 6 rollout files
+
+
+[1/6] prompt0_layer16_alpha-2.5_rollouts.jsonl
+  Judging rollout 0...     ⚠️  API error (attempt 1/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXee9LMcR3eTWv5GSPbr2'}
+    Retrying in 2s...
+    ⚠️  API error (attempt 2/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXee9WBxegCptLN23tp9L'}
+    Retrying in 4s...
+    ⚠️  API error (attempt 3/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXee9qNsSoLgv9EngDRiq'}
+    ❌ Failed after 3 attempts
+❌ FAILED
+  Judging rollout 1...     ⚠️  API error (attempt 1/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXee9wxzveLLeozaw3dGw'}
+    Retrying in 2s...
+    ⚠️  API error (attempt 2/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeA7P31ohJctNw4mi5E'}
+    Retrying in 4s...
+    ⚠️  API error (attempt 3/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeARjqqXsWLEi5SRDND'}
+    ❌ Failed after 3 attempts
+❌ FAILED
+  ✓ Saved 0 judgments to prompt0_layer16_alpha-2.5_judge_results.jsonl
+
+[2/6] prompt0_layer16_alpha0.0_rollouts.jsonl
+  Judging rollout 0...     ⚠️  API error (attempt 1/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeAXvAhyZWYUGZSWaDh'}
+    Retrying in 2s...
+    ⚠️  API error (attempt 2/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeAiBoXT6PRapTPkfiH'}
+    Retrying in 4s...
+    ⚠️  API error (attempt 3/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeB3Zd4TDeMWY7NRGqg'}
+    ❌ Failed after 3 attempts
+❌ FAILED
+  Judging rollout 1...     ⚠️  API error (attempt 1/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeB9s9E9aq1u2pi9Y5f'}
+    Retrying in 2s...
+    ⚠️  API error (attempt 2/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeBKzbSfazBxdbvAF4N'}
+    Retrying in 4s...
+    ⚠️  API error (attempt 3/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeBe6WuyMFBW9bUCe3H'}
+    ❌ Failed after 3 attempts
+❌ FAILED
+  ✓ Saved 0 judgments to prompt0_layer16_alpha0.0_judge_results.jsonl
+
+[3/6] prompt0_layer16_alpha2.5_rollouts.jsonl
+  Judging rollout 0...     ⚠️  API error (attempt 1/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeBkD7spmWNFjoW3YN8'}
+    Retrying in 2s...
+    ⚠️  API error (attempt 2/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeBvK6Ard3XDxvVtTyY'}
+    Retrying in 4s...
+    ⚠️  API error (attempt 3/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeCEUypbnDkC7wS3W2c'}
+    ❌ Failed after 3 attempts
+❌ FAILED
+  Judging rollout 1...     ⚠️  API error (attempt 1/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeCLYc6e6qhUuuzbrA2'}
+    Retrying in 2s...
+    ⚠️  API error (attempt 2/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeCXVfu1s4eJwFE83Ec'}
+    Retrying in 4s...
+    ⚠️  API error (attempt 3/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeCqqyvhdDhbv6p6GQi'}
+    ❌ Failed after 3 attempts
+❌ FAILED
+  ✓ Saved 0 judgments to prompt0_layer16_alpha2.5_judge_results.jsonl
+
+[4/6] prompt0_layer24_alpha-2.5_rollouts.jsonl
+  Judging rollout 0...     ⚠️  API error (attempt 1/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeCzxQuwXL1WDPfLZp5'}
+    Retrying in 2s...
+    ⚠️  API error (attempt 2/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeDBALEaZz93WD6aisY'}
+    Retrying in 4s...
+    ⚠️  API error (attempt 3/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeDVW9PBNKxopXFo4xg'}
+    ❌ Failed after 3 attempts
+❌ FAILED
+  Judging rollout 1...     ⚠️  API error (attempt 1/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeDbdExRR94whmRiHri'}
+    Retrying in 2s...
+    ⚠️  API error (attempt 2/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeDmPsF3SpPCWxut2bq'}
+    Retrying in 4s...
+    ⚠️  API error (attempt 3/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeE5fxdaxQNnkNRmNFo'}
+    ❌ Failed after 3 attempts
+❌ FAILED
+  ✓ Saved 0 judgments to prompt0_layer24_alpha-2.5_judge_results.jsonl
+
+[5/6] prompt0_layer24_alpha0.0_rollouts.jsonl
+  Judging rollout 0...     ⚠️  API error (attempt 1/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeECXxjEC1CnfSoi93M'}
+    Retrying in 2s...
+    ⚠️  API error (attempt 2/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeEN4h6Jy5v8wUkyr7S'}
+    Retrying in 4s...
+    ⚠️  API error (attempt 3/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeEgEqWtLi91PzPTn9r'}
+    ❌ Failed after 3 attempts
+❌ FAILED
+  Judging rollout 1...     ⚠️  API error (attempt 1/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeEnQfLqf5X1PKRhkaa'}
+    Retrying in 2s...
+    ⚠️  API error (attempt 2/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeEwuRBcs815F3skHSA'}
+    Retrying in 4s...
+    ⚠️  API error (attempt 3/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeFGcJuo8HW5NG8RBPP'}
+    ❌ Failed after 3 attempts
+❌ FAILED
+  ✓ Saved 0 judgments to prompt0_layer24_alpha0.0_judge_results.jsonl
+
+[6/6] prompt0_layer24_alpha2.5_rollouts.jsonl
+  Judging rollout 0...     ⚠️  API error (attempt 1/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeFNupm8pDpGgt1B61b'}
+    Retrying in 2s...
+    ⚠️  API error (attempt 2/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeFYaF2bBuf6VuNuScL'}
+    Retrying in 4s...
+    ⚠️  API error (attempt 3/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeFreRwEHSwtqtmj6PJ'}
+    ❌ Failed after 3 attempts
+❌ FAILED
+  Judging rollout 1...     ⚠️  API error (attempt 1/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeFy3A5HZdvKfpkoZsA'}
+    Retrying in 2s...
+    ⚠️  API error (attempt 2/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeG8gLZ6bxENy7ooe59'}
+    Retrying in 4s...
+    ⚠️  API error (attempt 3/3): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXeeGSo1eq3ZmkTc4QvuK'}
+    ❌ Failed after 3 attempts
+❌ FAILED
+  ✓ Saved 0 judgments to prompt0_layer24_alpha2.5_judge_results.jsonl
+
+======================================================================
+✓ ALL ROLLOUTS JUDGED!
+  Total rollouts: 12
+  Newly judged: 0
+  Skipped (resume): 0
+  Failed: 12
+======================================================================
+
